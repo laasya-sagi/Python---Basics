@@ -10,7 +10,7 @@
 # print(type(student))
 # print(len(student))
 # student[4]=78
-# print(student[4]) # error , it can wbe changed within the range.
+# print(student[4]) # error , it can be changed within the range.
 # print(student)
 
 #slicing
@@ -51,7 +51,7 @@
 
 # remove and pop
 l2=[2,1,3,4,1]
-l2.remove(1)
-# l2.pop(3)
+# l2.remove(1)
+l2.pop(3)
 print(l2)
 

@@ -11,12 +11,12 @@ f1=int(input("Enter the no:"))
 f2=int(input("Enter the no:"))
 f3=int(input("Enter the no:"))
 if(f1>=f2 and f1>=f3):
-    print("The first no is:",f1)
+    print("The first no ",f1 ,"is gratest.")
 # elif(f2>f1 and f2>f3):  
 elif(f2>=f3):#,as id first cond is false f2 is only greater.
-    print("The second no is:",f2)
+    print("The second no ",f2 ,"is gratest.")
 else:
-    print("The third22 no is:",f3)
+    print("The third no ",f3 ,"is gratest.")
 
 # 2. WAP to find the greatest of 4 numbers entered by the user.
 f1=int(input("Enter the first no:"))
